@@ -487,12 +487,12 @@
 
         <form id="quizForm" onsubmit="return false;">
 
-            <!-- Pergunta 1 -->
+            <!-- Pergunta 1 (Correta: C) -->
             <div class="pergunta" id="q1box">
                 <p class="enunciado">1) 🔢 Na Etapa 3, o código percorre todo o vocabulário <code>stem_words</code> e preenche <code>bag_of_words</code> com <code>1</code> ou <code>0</code>. O que os números <code>1</code> e <code>0</code> representam nesse vetor?</p>
-                <label class="opcao"><input type="radio" name="q1" value="a"> <code>1</code> indica que a palavra do vocabulário está presente na frase de exemplo; <code>0</code> indica que ela está ausente.</label>
-                <label class="opcao"><input type="radio" name="q1" value="b"> <code>1</code> indica que a palavra tem mais de 5 letras; <code>0</code> indica que ela está em maiúsculo.</label>
-                <label class="opcao"><input type="radio" name="q1" value="c"> <code>1</code> significa que o chatbot deve desligar; <code>0</code> significa que deve reiniciar.</label>
+                <label class="opcao"><input type="radio" name="q1" value="a"> <code>1</code> indica que a palavra tem mais de 5 letras; <code>0</code> indica que ela está em maiúsculo.</label>
+                <label class="opcao"><input type="radio" name="q1" value="b"> <code>1</code> significa que o chatbot deve desligar; <code>0</code> significa que deve reiniciar.</label>
+                <label class="opcao"><input type="radio" name="q1" value="c"> <code>1</code> indica que a palavra do vocabulário está presente na frase de exemplo; <code>0</code> indica que ela está ausente.</label>
                 <label class="opcao"><input type="radio" name="q1" value="d"> Representam a quantidade de arquivos <code>.pkl</code> salvos na pasta do projeto.</label>
             </div>
 
@@ -511,22 +511,22 @@
                 </div>
             </div>
 
-            <!-- Pergunta 3 -->
+            <!-- Pergunta 3 (Correta: B) -->
             <div class="pergunta" id="q3box">
                 <p class="enunciado">3) 📋 Por que o código usa <code>labels_encoding = list(labels)</code> em vez de fazer diretamente <code>labels_encoding = labels</code> dentro do loop?</p>
-                <label class="opcao"><input type="radio" name="q3" value="a"> Para criar uma nova cópia independente da lista de zeros a cada iteração; sem <code>list()</code>, todas as categorias acabariam acumulando vários <code>1</code>s na mesma lista.</label>
-                <label class="opcao"><input type="radio" name="q3" value="b"> Porque a variável <code>labels</code> originalmente é um arquivo de áudio MP3.</label>
+                <label class="opcao"><input type="radio" name="q3" value="a"> Porque a variável <code>labels</code> originalmente é um arquivo de áudio MP3.</label>
+                <label class="opcao"><input type="radio" name="q3" value="b"> Para criar uma nova cópia independente da lista de zeros a cada iteração; sem <code>list()</code>, todas as categorias acabariam acumulando vários <code>1</code>s na mesma lista.</label>
                 <label class="opcao"><input type="radio" name="q3" value="c"> Para converter todos os números <code>0</code> em texto escrito por extenso.</label>
                 <label class="opcao"><input type="radio" name="q3" value="d"> Porque o Python proíbe o uso do sinal de igual (<code>=</code>) dentro de laços <code>for</code>.</label>
             </div>
 
-            <!-- Pergunta 4 -->
+            <!-- Pergunta 4 (Correta: D) -->
             <div class="pergunta" id="q4box">
                 <p class="enunciado">4) 🌱 Antes de montar o <code>bag_of_words</code>, o loop aplica <code>stemmer.stem(word.lower())</code> em cada palavra de <code>pattern_words</code>. Por que esse passo é obrigatório?</p>
-                <label class="opcao"><input type="radio" name="q4" value="a"> Porque o vocabulário <code>stem_words</code> foi reduzido ao radical em minúsculas; sem aplicar a mesma redução na frase, a comparação <code>if word in pattern_words</code> falharia.</label>
-                <label class="opcao"><input type="radio" name="q4" value="b"> Para aumentar o tamanho das frases duplicando todas as consoantes.</label>
-                <label class="opcao"><input type="radio" name="q4" value="c"> Para apagar o vetor <code>labels_encoding</code> antes de salvá-lo em <code>training_data</code>.</label>
-                <label class="opcao"><input type="radio" name="q4" value="d"> Porque a biblioteca <code>NumPy</code> só aceita palavras escritas com letras maiúsculas.</label>
+                <label class="opcao"><input type="radio" name="q4" value="a"> Para aumentar o tamanho das frases duplicando todas as consoantes.</label>
+                <label class="opcao"><input type="radio" name="q4" value="b"> Para apagar o vetor <code>labels_encoding</code> antes de salvá-lo em <code>training_data</code>.</label>
+                <label class="opcao"><input type="radio" name="q4" value="c"> Porque a biblioteca <code>NumPy</code> só aceita palavras escritas com letras maiúsculas.</label>
+                <label class="opcao"><input type="radio" name="q4" value="d"> Porque o vocabulário <code>stem_words</code> foi reduzido ao radical em minúsculas; sem aplicar a mesma redução na frase, a comparação <code>if word in pattern_words</code> falharia.</label>
             </div>
 
             <!-- Pergunta 5 (Desafio de Código) -->
@@ -543,11 +543,11 @@
                 </div>
             </div>
 
-            <!-- Pergunta 6 -->
+            <!-- Pergunta 6 (Correta: B) -->
             <div class="pergunta" id="q6box">
                 <p class="enunciado">6) 🧠 Ao final da Etapa 4, o que exatamente representam as duas listas retornadas <code>train_x</code> e <code>train_y</code> para o treinamento da rede neural do chatbot?</p>
-                <label class="opcao"><input type="radio" name="q6" value="a"> <code>train_x</code> são os dados de entrada (vetores Bag of Words das frases) e <code>train_y</code> são as respostas esperadas (vetores One-Hot das categorias).</label>
-                <label class="opcao"><input type="radio" name="q6" value="b"> <code>train_x</code> é o código HTML da página e <code>train_y</code> é a folha de estilos CSS.</label>
+                <label class="opcao"><input type="radio" name="q6" value="a"> <code>train_x</code> é o código HTML da página e <code>train_y</code> é a folha de estilos CSS.</label>
+                <label class="opcao"><input type="radio" name="q6" value="b"> <code>train_x</code> são os dados de entrada (vetores Bag of Words das frases) e <code>train_y</code> são as respostas esperadas (vetores One-Hot das categorias).</label>
                 <label class="opcao"><input type="radio" name="q6" value="c"> Ambas guardam apenas as datas em que o usuário abriu o programa.</label>
                 <label class="opcao"><input type="radio" name="q6" value="d"> <code>train_x</code> contém os erros de sintaxe e <code>train_y</code> contém a senha do servidor.</label>
             </div>
@@ -563,6 +563,21 @@
     </div>
 
     <script>
+        function embaralharAlternativas() {
+            document.querySelectorAll(".pergunta").forEach(box => {
+                const opcoes = Array.from(box.querySelectorAll("label.opcao"));
+                if (opcoes.length > 1) {
+                    for (let i = opcoes.length - 1; i > 0; i--) {
+                        const j = Math.floor(Math.random() * (i + 1));
+                        [opcoes[i], opcoes[j]] = [opcoes[j], opcoes[i]];
+                    }
+                    opcoes.forEach(op => box.appendChild(op));
+                }
+            });
+        }
+
+        window.addEventListener("DOMContentLoaded", embaralharAlternativas);
+
         function atualizarTelemetria() {
             const feitas = [
                 !!document.querySelector('input[name="q1"]:checked'),
@@ -584,12 +599,12 @@
 
         function corrigir() {
             const gabarito = {
-                q1: { tipo: "radio", resposta: "a", display: "a" },
+                q1: { tipo: "radio", resposta: "c", display: "c" },
                 q2: { tipo: "text",  resposta: "index", display: "index" },
-                q3: { tipo: "radio", resposta: "a", display: "a" },
-                q4: { tipo: "radio", resposta: "a", display: "a" },
+                q3: { tipo: "radio", resposta: "b", display: "b" },
+                q4: { tipo: "radio", resposta: "d", display: "d" },
                 q5: { tipo: "text",  resposta: "array", display: "array" },
-                q6: { tipo: "radio", resposta: "a", display: "a" }
+                q6: { tipo: "radio", resposta: "b", display: "b" }
             };
 
             let pontos = 0;
@@ -777,3 +792,4 @@
 
 </body>
 </html>
+
